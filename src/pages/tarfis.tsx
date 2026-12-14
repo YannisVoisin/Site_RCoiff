@@ -39,9 +39,9 @@ const tarifs: CategorieTarif[] = [
     ],
   },
   {
-    titre: "+ DE 10 ANS",
+    titre: "Taris ado + étudiant",
     prestations: [
-        { nom: "Tarif étudiant", prix: "-15%" },
+        { nom: "Tarif étudiant + adolescent (entre 10 et 25 ans)", prix: "-15%" },
     ],
   }
   
