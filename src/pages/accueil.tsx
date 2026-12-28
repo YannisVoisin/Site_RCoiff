@@ -21,11 +21,43 @@ export default function Accueil() {
         </div>
       </div>
       <div className="flex column">
-        <img
-          className="h-auto w-1/2 block m-15 object-contain"
-          src="/assets/photo_presentation.jpg"
-          alt="photo_presentation"
-        />
+        <div className="grid grid-cols-5 grid-rows-2 gap-3 w-1/2 m-15 h-[450px]">
+          {/* Grande photo du salon */}
+          <div className="col-span-3 overflow-hidden rounded-xl">
+            <img
+              src="/assets/ensembles_1.jpg"
+              alt="Photos de groupe n°1"
+              className="w-full h-full object-cover"
+            />
+          </div>
+
+          {/* Réalisation coiffure */}
+          <div className="col-span-2 overflow-hidden rounded-xl">
+            <img
+              src="/assets/plante_centrale.jpg"
+              alt="Plante Centrale"
+              className="w-full h-full object-cover"
+            />
+          </div>
+
+          {/* Matériel */}
+          <div className="col-span-2 overflow-hidden rounded-xl">
+            <img
+              src="/assets/postes.jpg"
+              alt="Postes du salon"
+              className="w-full h-full object-cover"
+            />
+          </div>
+
+          {/* Équipe */}
+          <div className="col-span-3 overflow-hidden rounded-xl">
+            <img
+              src="/assets/ensembles_2.jpg"
+              alt="Photos de groupe n°2"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </div>
         <div className="white w-1/2 m-15">
           <div>
             <h2 className="text-center text-2xl font-bold mb-7">
@@ -58,26 +90,50 @@ export default function Accueil() {
       </div>
       <h2 className="text-center text-2xl font-bold mb-12">Partenaires</h2>
       <div className="bande">
-        <img
-          src="/assets/eugene_perma.avif"
-          alt="Eugene Perma"
-          style={{ animationDelay: "0s" }}
-        />
-        <img
-          src="/assets/nook-logo.svg"
-          alt="Nook"
-          style={{ animationDelay: "-5s" }}
-        />
-        <img
-          src="/assets/gaia.jpg"
-          alt="Couleurs Gaïa"
-          style={{ animationDelay: "-10s" }}
-        />
-        <img
-          src="/assets/revlon.svg"
-          alt="Revlon"
-          style={{ animationDelay: "-15s" }}
-        />
+        <a
+          href="https://fr.eugeneperma-professionnel.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/eugene_perma.avif"
+            alt="Eugene Perma"
+            style={{ animationDelay: "0s" }}
+          />
+        </a>
+        <a
+          href="https://nookcosmetics.it/en/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/nook-logo.svg"
+            alt="Nook"
+            style={{ animationDelay: "-5s" }}
+          />
+        </a>
+        <a
+          href="https://www.couleursgaia.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/gaia.jpg"
+            alt="Couleurs Gaïa"
+            style={{ animationDelay: "-10s" }}
+          />
+        </a>
+        <a
+          href="https://www.revlon.fr/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/assets/revlon.svg"
+            alt="Revlon"
+            style={{ animationDelay: "-15s" }}
+          />
+        </a>
       </div>
     </>
   );
