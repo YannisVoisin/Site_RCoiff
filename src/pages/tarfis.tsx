@@ -56,7 +56,7 @@ export default function Tarifs() {
   };
 
   return (
-   <main className="min-h-screen w-full bg-[#E4D5C7] flex flex-col items-center px-8 pt-28 pb-16">
+   <main className="min-h-screen w-full flex flex-col items-center px-8 pt-28 pb-16">
     <h1 className="text-4xl font-bold mb-12">Tarifs et fidélité</h1>
 
     <div className="flex flex-col lg:flex-row items-start gap-8 w-full max-w-6xl">
