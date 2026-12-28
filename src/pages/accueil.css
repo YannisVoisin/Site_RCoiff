@@ -1,0 +1,48 @@
+.bande {
+  position: relative;
+  width: 70%;
+  margin: 0 auto;
+  height: 4rem;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+}
+
+.bande img {
+  position: absolute;
+  top: 0;
+  width: 9rem;
+  height: 4rem;
+  object-fit: contain;
+  animation: traverse 20s linear infinite;
+}
+
+@media (max-width: 640px) {
+  .bande {
+    width: 100%;
+  }
+  .bande img {
+    width: 6rem;
+  }
+}
+
+@keyframes traverse {
+  from {
+    left: 100%;
+  }
+  to {
+    left: -9rem;
+  }
+}
